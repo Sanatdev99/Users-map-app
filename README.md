@@ -1,36 +1,47 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# United Logistics – Auto Shipping Website
 
-## Getting Started
+Website for an auto transport company that ships cars across the 48 US states. Customers can get a quote, learn about services and read shipping guides.
 
-First, run the development server:
+**Live site:** [users-map-app.vercel.app](https://users-map-app.vercel.app)
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+## Features
+
+- **Quote request form** in the hero section
+- **ZIP and city autocomplete** for pickup and delivery: suggests matching US ZIP codes, cities and states as the customer types
+- **Blog written in Markdown**: posts such as how to ship a car and what car shipping costs are loaded from `.md` files
+- **Service, about and contact pages**
+- **Trust sections**: how it works, why choose us and FAQ
+- **Animations** with Framer Motion
+- **Responsive design** for phones and desktop
+
+## Tech stack
+
+- Next.js (App Router) and TypeScript
+- Tailwind CSS
+- Framer Motion
+- gray-matter, remark and react-markdown for the blog
+- Deployed on Vercel
+
+## Project structure
+
+```
+app/            Pages: home, services, about, contact, blog, blog/[slug]
+components/
+  home/         Hero with quote form, services, how it works, FAQ
+  layout/       Navbar and footer
+lib/            ZIP autocomplete hook, blog post loader
+content/        Blog posts in Markdown
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Run locally
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+```bash
+npm install
+npm run dev
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+Then open http://localhost:3000.
 
-## Learn More
+## Author
 
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Built by [Sanat Abdalov](https://www.linkedin.com/in/sanat-abdalov-03b488192). Portfolio: [sanatdev99.github.io](https://sanatdev99.github.io)
